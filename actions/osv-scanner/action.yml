@@ -15,7 +15,7 @@ inputs:
     default: "."
   version:
     required: false
-    default: "2.7.0"
+    default: "2.8.0"
   sha256:
     # Сумма ассета пином ЗДЕСЬ, а не файлом сумм апстрима: osv-scanner
     # такого файла не публикует вовсе (#13 — проверено пробами по девяти
@@ -27,7 +27,7 @@ inputs:
     # честно откажется ставить бинарь.
     description: "sha256 ассета osv-scanner_linux_amd64 для пина version"
     required: false
-    default: "160c6253e2922e9e0a6a9771c5c4c40a4b3c6090b34a3cdd5e80c96cc2e4218b"
+    default: "8ef2f8645e489d8801cfa658c6e7baca2a51e8972170a09e80bedd4ccb768494"
 runs:
   using: composite
   steps:
